@@ -26,6 +26,7 @@ const sb=createClient(SUPABASE_URL,SUPABASE_KEY);
 const $=id=>document.getElementById(id);const money=n=>new Intl.NumberFormat('es-UY',{style:'currency',currency:'UYU',maximumFractionDigits:2}).format(Number(n)||0);const dateFmt=s=>s?new Date(s+'T12:00:00').toLocaleDateString('es-UY'):'—';const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let user=null,role='consulta',records=[],suppliers=[],editingPhotoPath=null,newPhoto=null;
 const canEdit=()=>role==='admin';
+  function toggleHumidity(){const p=$('product').value.toLowerCase();const show=p.includes('chip')||p.includes('fardo');$('humidityFields').classList.toggle('hidden',!show);if(!show){$('humidityMin').value='';$('humidityMax').value='';}}
 function msg(el,text,error=false){$(el).textContent=text;$(el).className=error?'hint error':'hint';}
 function table(rows,headers){if(!rows.length)return '<div class="empty">Todavía no hay registros.</div>';return '<table><thead><tr>'+headers.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody></table>';}
 function sorted(){return [...records].sort((a,b)=>String(a.fecha).localeCompare(String(b.fecha))||String(a.created_at).localeCompare(String(b.created_at)));}
