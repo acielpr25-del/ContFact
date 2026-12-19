@@ -1,4 +1,17 @@
- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
- <rect width="512" height="512" rx="100" fill="#1565c0"/>
-   <text x="256" y="310" font-size="220" text-anchor="middle" fill="white">F</text>
-   </svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#075b42"/><stop offset="1" stop-color="#063b30"/></linearGradient>
+ <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e9f0ee"/></linearGradient>
+ <linearGradient id="check" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#54e52d"/><stop offset="1" stop-color="#16b92c"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="108" fill="url(#bg)"/>
+<path d="M132 78h175l83 84v253H132z" fill="url(#paper)"/>
+<path d="M307 78v65q0 19 19 19h64z" fill="#cbd8d5"/>
+<rect x="169" y="190" width="164" height="15" rx="7.5" fill="#71818d"/>
+<rect x="169" y="226" width="164" height="15" rx="7.5" fill="#71818d"/>
+<rect x="169" y="274" width="173" height="100" rx="10" fill="none" stroke="#71818d" stroke-width="10"/>
+<path d="M169 307h173M169 340h173M230 274v100" stroke="#71818d" stroke-width="8"/>
+<circle cx="351" cy="357" r="91" fill="#fff" opacity=".96"/>
+<circle cx="351" cy="357" r="79" fill="url(#check)"/>
+<path d="m310 357 27 28 56-61" fill="none" stroke="#fff" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
